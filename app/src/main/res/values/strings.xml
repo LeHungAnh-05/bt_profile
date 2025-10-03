@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="back_button_description">Quay lại</string>
+    <string name="edit_button_description">Chỉnh sửa</string>
+
+    <!-- Các chuỗi khác của bạn -->
+</resources>
